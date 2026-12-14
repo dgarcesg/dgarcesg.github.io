@@ -1,26 +1,31 @@
 # Adriana Garcés García
 
-Mi sitio personal: <https://dgarcesg.github.io>
+My personal website: <https://dgarcesg.github.io>
 
-Está hecho con [Jekyll](https://jekyllrb.com/) y el tema [al-folio](https://github.com/alshedivat/al-folio), y se publica con GitHub Actions cada vez que se sube un cambio a `main`.
+Built with [Jekyll](https://jekyllrb.com/) and the [academic-homepage](https://github.com/luost26/academic-homepage) template. GitHub Actions builds it on every push to `main` and publishes it on the `gh-pages` branch.
 
-## Dónde se edita cada cosa
+## Where to edit
 
-| Qué | Archivo |
+| What | File |
 | --- | --- |
-| Bio y foto | `_pages/about.md`, `assets/img/prof_pic.jpg` |
-| Publicaciones | `_bibliography/papers.bib` |
-| Proyectos | `_projects/` |
-| Repositorios | `_data/repositories.yml` |
-| CV (pestaña) | `_data/cv.yml` |
-| CV en PDF (sin dirección, teléfono ni correo) | `assets/pdf/CV_Adriana_Garces_Garcia.pdf` |
-| Enlaces de contacto | `_data/socials.yml` |
-| Color de resalte (guinda) | `$purple-color` en `assets/css/main.scss` |
+| Name, photo, links and "About Me" | `_data/profile.yml`, `assets/img/prof_pic.jpg` |
+| Menu | `_data/navigation.yml` |
+| Publications | `_publications/` |
+| Projects (Projects page and "Selected Repositories" on Home) | `_projects/` |
+| CV page | `_data/cv.yml` |
+| CV in PDF (the "Download PDF" button appears when this file exists) | `assets/pdf/CV_Adriana_Garces_Garcia.pdf` |
 
-## Privacidad
+## Preview locally
 
-`CV/`, `ACADEMIC BACKGROUND/` y `PROFILE PHOTO/` están en `.gitignore` a propósito: traen datos personales y no deben subirse a este repositorio público.
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-## Licencia
+## Privacy
 
-El tema al-folio se distribuye con licencia MIT (ver `LICENSE`).
+The `CV/`, `ACADEMIC BACKGROUND/` and `PROFILE PHOTO/` folders are in `.gitignore` on purpose: they hold personal data and must not be uploaded to this public repository. No phone number or email address is published on the site.
+
+## Licence
+
+The academic-homepage template is distributed under the MIT licence (see `LICENSE`).

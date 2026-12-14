@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% comment %}
+  Detail page of a project in _projects/. The links row comes from the project's front matter.
+{% endcomment %}
+<div class="row justify-content-center">
+    <div class="col-xl-10">
+        <p class="small mt-3 mb-2">
+            <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-angle-double-left"></i> All projects</a>
+        </p>
+        <article class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-4 p-md-5 project-content">
+                <h1 class="h2 mb-3">{{ page.title }}</h1>
+                <p class="abstract-links mb-0">
+                    {% for link in page.links %}
+                    <a target="_blank" href="{{ link.url }}">[{{ link.name }}]</a>
+                    {% endfor %}
+                </p>
+                <hr>
+                {{ content }}
+            </div>
+        </article>
+    </div>
+</div>

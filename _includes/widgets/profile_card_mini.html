@@ -7,15 +7,14 @@
                         {% if site.data.profile.portrait_url %}
                         <!-- When the screen is wider than md, float the portrait on the right -->
                         <div class="figure d-none d-md-block">
-                            <img 
-                                src="{{ site.data.profile.portrait_url | relative_url }}" 
-                                class="figure-img img-fluid" 
-                                data-toggle="tooltip" 
-                                data-placement="top" 
-                                title="{{ site.data.profile.portrait_caption }}">
+                            <img
+                                src="{{ site.data.profile.portrait_url | relative_url }}"
+                                class="figure-img img-fluid"
+                                alt="Portrait of {{ site.data.profile.primary_name }}"
+                                {% if site.data.profile.portrait_caption %}data-toggle="tooltip" data-placement="top" title="{{ site.data.profile.portrait_caption }}"{% endif %}>
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait">
+                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait of {{ site.data.profile.primary_name }}">
                         </div>
                         {% endif %}
                     </div>
@@ -34,6 +33,7 @@
                     </div>
                 </div>
 
+                {% if site.data.profile.email %}
                 <div class="row small">
                     <div class="col text-center">
                         <a class="email-text" href="mailto:{{ site.data.profile.email | encode_email }}">
@@ -41,6 +41,7 @@
                         </a>
                     </div>
                 </div>
+                {% endif %}
 
                 <div class="row pt-2">
                     <div class="col text-center h4">
@@ -56,7 +57,7 @@
                         {% endif %}
                         
                         {% if site.data.profile.github %}
-                        <a class="px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}">
+                        <a class="px-1 no-break" target="_blank" href="https://github.com/{{ site.data.profile.github }}" aria-label="GitHub" title="GitHub">
                             <i class="fab fa-github"></i>
                         </a>
                         {% endif %}
@@ -68,7 +69,7 @@
                         {% endif %}
 
                         {% if site.data.profile.linkedin %}
-                        <a class="px-1 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}">
+                        <a class="px-1 no-break" target="_blank" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}" aria-label="LinkedIn" title="LinkedIn">
                             <i class="fab fa-linkedin"></i>
                         </a>
                         {% endif %}
