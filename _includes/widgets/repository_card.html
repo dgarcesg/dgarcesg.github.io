@@ -1,0 +1,16 @@
+{% comment %}
+  "Selected Repositories" card on the home page, styled like publication_card.html.
+{% endcomment %}
+{% assign repositories = include.repositories %}
+<div class="my-3 p-0 bg-white shadow-sm rounded-xl">
+    <h6 class="border-bottom border-gray p-3 mb-0">
+        {{ include.title }}
+        <a href="{{ '/repositories/' | relative_url }}">(view all <i class="fas fa-angle-double-right"></i>)</a>
+    </h6>
+    {% for item in repositories %}
+        {% include widgets/repository_item.html item=item last=false %}
+    {% endfor %}
+    <h6 class="d-block p-3 mt-0 text-right">
+        <a href="{{ '/repositories/' | relative_url }}">All repositories <i class="fas fa-angle-double-right"></i></a>
+    </h6>
+</div>

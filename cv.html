@@ -1,0 +1,85 @@
+---
+layout: default
+title : CV
+navbar_title: CV
+description: Curriculum vitae of Diana Adriana Garcés García.
+---
+{% comment %}
+  The content lives in _data/cv.yml.
+  The "Download PDF" button only appears when the PDF exists in the repository.
+{% endcomment %}
+{% assign cv = site.data.cv %}
+{% assign cv_pdf_path = "/assets/pdf/CV_Adriana_Garces_Garcia.pdf" %}
+{% assign cv_pdf = site.static_files | where: "path", cv_pdf_path | first %}
+
+<div class="row justify-content-center">
+    <div class="col-xl-10">
+        <article class="card border-0 shadow-sm bg-white mt-3">
+            <div class="card-body p-4 p-md-5 cv">
+
+                <div class="d-flex flex-wrap justify-content-between align-items-start">
+                    <div class="mr-3">
+                        <h1 class="h3 mb-1">{{ cv.name }}</h1>
+                        <p class="text-muted mb-0">{{ cv.location }}</p>
+                    </div>
+                    {% if cv_pdf %}
+                    <a class="btn btn-outline-dark btn-sm mt-2" href="{{ cv_pdf.path | relative_url }}" target="_blank">
+                        <i class="fas fa-file-pdf"></i> Download PDF
+                    </a>
+                    {% endif %}
+                </div>
+
+                {% for section in cv.sections %}
+                <h2>{{ section.title }}</h2>
+
+                {% for entry in section.entries %}
+                <div class="cv-entry">
+                    <div class="cv-entry-head">
+                        <strong>{{ entry.org }}</strong>
+                        {% if entry.date %}<span class="cv-date">{{ entry.date }}</span>{% endif %}
+                    </div>
+                    {% if entry.text %}<div>{{ entry.text }}</div>{% endif %}
+                    {% for role in entry.roles %}
+                    <div class="cv-entry-head">
+                        <span class="cv-role">{{ role.title }}</span>
+                        {% if role.date %}<span class="cv-date">{{ role.date }}</span>{% endif %}
+                    </div>
+                    {% if role.items %}
+                    <ul>
+                        {% for item in role.items %}
+                        {% if item.text %}
+                        <li>{{ item.text }}
+                            <ul>
+                                {% for sub in item.items %}<li>{{ sub }}</li>{% endfor %}
+                            </ul>
+                        </li>
+                        {% else %}
+                        <li>{{ item }}</li>
+                        {% endif %}
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                    {% endfor %}
+                </div>
+                {% endfor %}
+
+                {% if section.publications %}
+                {% for pub in section.publications %}
+                <p class="mb-2">
+                    {{ pub.authors }} ({{ pub.year }}). <a href="{{ pub.url }}" target="_blank">“{{ pub.title }}”</a>{% if pub.venue %} <i>{{ pub.venue }}</i>.{% endif %}
+                </p>
+                {% endfor %}
+                <p class="mt-3">
+                    <a href="{{ '/publications' | relative_url }}">All publications <i class="fas fa-angle-double-right"></i></a>
+                </p>
+                {% endif %}
+
+                {% for skill in section.skills %}
+                <p class="mb-2"><strong>{{ skill.label }}:</strong> {{ skill.text }}</p>
+                {% endfor %}
+
+                {% endfor %}
+            </div>
+        </article>
+    </div>
+</div>

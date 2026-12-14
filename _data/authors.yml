@@ -1,0 +1,5 @@
+# How authors are shown in the publication list.
+# Authors without an entry here are shown with the name used in the publication file.
+
+"Adriana Garcés":
+  bold: true

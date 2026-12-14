@@ -1,125 +1,112 @@
-# Datos de la pestaña CV. Se muestran con _includes/cv/render.liquid.
-# Sin dirección, teléfono ni correo: este archivo es público.
-cv:
-  name: Adriana Garcés García
-  label: Abogada
-  location: Lima, Perú
-  summary: >-
-    Soy abogada especialista en Derecho de la Competencia, Regulación de Servicios Públicos y Datos Personales.
-    Actualmente curso la Diplomatura de Especialización Ciencia de Datos para las Ciencias Sociales y la Gestión Pública de la PUCP.
+# Content of the CV page (cv.html), taken from the Word CV in the same order.
+# No phone number or email address: this site is public.
+# British spelling, as in the rest of the site.
 
-  sections:
-    - titulo: Experiencia profesional
-      tipo: experiencia
-      entradas:
-        - company: Hernández & Cía Abogados
-          position: Asociada, Área de Competencia y Consumidor
-          location: Lima, Perú
-          start_date: 2025
-          end_date: actual
-          summary: Setiembre de 2025 a la actualidad
-          highlights:
-            - Asesoría a empresas de los sectores salud, seguros y educación en la evaluación de normas para denunciar barreras burocráticas ilegales o carentes de razonabilidad.
-            - Análisis de impacto regulatorio del nuevo Reglamento de Protección de Datos Personales.
-            - Liderazgo en la presentación de operaciones para su autorización en control de concentraciones.
-            - Liderazgo en la implementación de programas de cumplimiento en competencia, protección al consumidor y protección de datos personales.
-            - Asesoría a empresas en procedimientos sancionadores por infracciones a las normas de libre competencia, competencia desleal, consumidor y protección de datos.
-            - Opiniones legales sobre prácticas comerciales de empresas de los sectores alimentos, banca, minería y retail, desde la perspectiva de competencia.
+name: Diana Adriana Garcés García
+location: Lima, Peru
 
-        - company: Bullard, Falla & Ezcurra Abogados
-          position: Asociada, Área de Regulación y Competencia
-          location: Lima, Perú
-          start_date: 2020
-          end_date: 2024
-          summary: Agosto de 2020 a abril de 2024
-          highlights:
-            - Asesoría a organismos multilaterales en la evaluación de regímenes regulatorios nacionales y en propuestas de mejora regulatoria.
-            - Análisis de impacto regulatorio de proyectos normativos en sectores como telecomunicaciones, energía e hidrocarburos.
-            - Asesoría a empresas en procedimientos sancionadores por infracciones a las normas de libre competencia, competencia desleal, consumidor y regulación de servicios públicos.
-            - Opiniones legales sobre acuerdos y prácticas comerciales desde la perspectiva de competencia y regulación.
-            - Asesoría legal en la estructuración de operaciones comerciales desde la perspectiva de competencia y control de concentraciones.
-            - Liderazgo en la organización del Competition Law Moot Court, evento académico realizado con la Universidad del Pacífico en 2022 y 2024.
+sections:
 
-        - company: Bullard, Falla & Ezcurra Abogados
-          position: Practicante, Área de Regulación y Competencia
-          location: Lima, Perú
-          start_date: 2017
-          end_date: 2020
-          summary: Octubre de 2017 a julio de 2020
+  - title: Education
+    entries:
+      - org: PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ
+        date: August 2026 - May 2027 (expected)
+        roles:
+          - title: Diploma of Specialisation in Data Science for Social Sciences and Public Management, Lima, Peru
+            items:
+              - Coursework completed to date includes Statistics and Mathematics, R and Python programming, Machine Learning, and Econometrics.
+      - org: PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ
+        date: March 2014 - July 2020
+        roles:
+          - title: Bachelor of Laws and Licentiate in Law, Lima, Peru
+            items:
+              - "Final grade average: 15.77/20. Top fifth of the class."
+              - "Licentiate report: Analysis of the standard of proof for anticompetitive effects in a tying and bundling case against Peru's largest telecom operator at the time."
+              - Key modules included Mathematics, Law and Economics, Economic Administrative Law, and Competition Law.
+              - Short-term exchange programmes at Universidad Diego Portales (Chile, July 2018) and the University of Tsukuba (Japan, July 2016), the latter on a full scholarship from the Japan International Cooperation Agency (JICA).
 
-    - titulo: Educación
-      tipo: educacion
-      entradas:
-        - studyType: Diplomatura de Especialización Ciencia de Datos para las Ciencias Sociales y la Gestión Pública (en curso)
-          institution: Pontificia Universidad Católica del Perú
-          location: Lima, Perú
-          date: 2026
-        - studyType: Escuela de verano en derecho y economía de la competencia de la Unión Europea (nivel avanzado)
-          institution: Universidad de Trento
-          location: Trento, Italia
-          date: 2024
-        - studyType: Título profesional de Abogada
-          institution: Pontificia Universidad Católica del Perú
-          location: Lima, Perú
-          date: 2023
-        - studyType: Curso de regulación energética en América Latina
-          institution: Universidad Externado de Colombia
-          location: Bogotá, Colombia
-          date: 2021
-        - studyType: Bachiller en Derecho
-          institution: Pontificia Universidad Católica del Perú
-          area: Diciembre de 2020
-          location: Lima, Perú
-          date: 2020
-        - studyType: Programa de intercambio de invierno
-          institution: Universidad Diego Portales
-          location: Santiago, Chile
-          date: 2018
-        - studyType: Programa de intercambio internacional de corta duración
-          institution: Universidad de Tsukuba
-          location: Ibaraki, Japón
-          date: 2016
+  - title: Professional Experience
+    entries:
+      - org: HERNÁNDEZ & CÍA ABOGADOS
+        date: September 2024 - Present
+        roles:
+          - title: Associate, Competition, Personal Data & Consumer Law Practice, Lima, Peru
+            items:
+              - Challenge regulations issued by ministries, sector regulators and local governments as bureaucratic barriers before the Peruvian Competition and Consumer Protection Agency (INDECOPI), assessing their legality, costs, benefits and alternatives across various sectors, including international trade, telecommunications, port infrastructure, health and education.
+              - Conducted regulatory impact analysis of emerging digital-economy rules for corporate clients, including Peru's new personal data protection package and draft e-commerce legislation on dark patterns and cross-border sales.
+              - Advise companies on competition law, merger control, data protection and consumer protection matters, including sanctioning proceedings before INDECOPI and sector regulators.
+      - org: BULLARD, FALLA & EZCURRA ABOGADOS
+        roles:
+          - title: External Consultant, Lima, Peru
+            date: May 2024 - August 2024
+            items:
+              - Led the 2024 Competition Law Moot Court, an initiative co-organised with Universidad del Pacífico to promote competition culture among law and economics students.
+              - Coordinated the case design, judges and 27 student teams from 12 countries across Latin America and Spain.
+          - title: Associate, Regulation & Competition Practice, Lima, Peru
+            date: August 2020 - April 2024
+            items:
+              - text: "Policy advisory for the World Bank Group:"
+                items:
+                  - Co-drafted guidelines to incorporate competition criteria into INDECOPI's methodology for reviewing bureaucratic barriers, based on the World Bank's Markets and Competition Policy Assessment Toolkit.
+                  - Co-drafted a National Competition Policy proposal for Peru, based on a diagnosis of institutional gaps across national, regional and local governments, with alternative implementation models and performance indicators.
+                  - Reviewed Peru's legislation and completed the OECD Product Market Regulation (PMR) questionnaires, covering sectors such as energy, transport, telecommunications, professions and public procurement, to calculate Peru's OECD–World Bank Group PMR indicators.
+              - Conducted regulatory impact analysis of draft legislation in the telecommunications, energy and hydrocarbons sectors for corporate clients and trade associations.
+              - Advised companies on competition law, merger control and public-utility regulation matters, including sanctioning proceedings before INDECOPI and sector regulators.
+          - title: Intern, Regulation & Competition Practice, Lima, Peru
+            date: October 2017 - July 2020
 
-    - titulo: Experiencia académica
-      tipo: experiencia
-      entradas:
-        - company: Pontificia Universidad Católica del Perú
-          position: Asistente de docencia, curso de Competencia y Propiedad Intelectual de la Maestría en Derecho de la Empresa
-          location: Lima, Perú
-          start_date: 2022
-          end_date: 2024
-        - company: Pontificia Universidad Católica del Perú
-          position: Asistente de docencia, curso de Derecho de la Competencia de la Facultad de Derecho
-          location: Lima, Perú
-          start_date: 2020
-          end_date: 2022
+  - title: Professional Development
+    entries:
+      - org: UNIVERSITÀ DI TRENTO
+        date: June 2024
+        roles:
+          - title: Trento Summer School on Advanced EU Competition Law & Economics, Trento, Italy
+      - org: UNIVERSIDAD EXTERNADO DE COLOMBIA
+        date: August 2021
+        roles:
+          - title: Course on Energy Regulation in Latin America, Bogotá, Colombia
 
-    - titulo: Becas y distinciones
-      tipo: premios
-      entradas:
-        - title: Beca para estudios de intercambio académico en Japón
-          awarder: Agencia de Cooperación Internacional del Japón (JICA)
-          date: 2016
+  - title: Teaching and Academic Activities
+    entries:
+      - org: PONTIFICIA UNIVERSIDAD CATÓLICA DEL PERÚ
+        date: March 2020 - December 2024
+        roles:
+          - title: Teaching Assistant of the Competition Law Course, Faculty of Law, Lima, Peru
+      - org: THEMIS – LAW REVIEW
+        date: February - December 2017
+        roles:
+          - title: Member of the Publications Commission, Lima, Peru
 
-    - titulo: Idiomas
-      tipo: idiomas
-      entradas:
-        - name: Español
-          summary: lengua materna
-        - name: Inglés
-          summary: avanzado (C1), IELTS, octubre de 2025
-        - name: Francés
-          summary: intermedio (B1), DELF B1, noviembre de 2025
+  - title: Data Analysis Projects and Tools
+    entries:
+      - org: TUPA bajo la lupa
+        date: "2026"
+        text: AI-assisted web app that checks operating-licence requirements imposed by municipalities against the law and a manually reviewed database of measures declared bureaucratic barriers in INDECOPI rulings.
+      - org: Road infrastructure lost to Peru’s Coastal El Niño events
+        date: "2026"
+        text: District-level analysis of 61,000+ damage records from Peru's civil defence agency (INDECI), linked to the official El Niño index. Analysis featured on independent journalism podcast La Contra.
 
-    - titulo: Membresías
-      tipo: experiencia
-      entradas:
-        - company: Colegio de Abogados de Lima
-          position: Agremiada
-          location: Lima, Perú
-          start_date: 2024
-          end_date: actual
-        - company: Revista Thêmis (PUCP)
-          position: Miembro de la Comisión de Publicaciones
-          location: Lima, Perú
-          date: 2017
+  - title: Selected Publications
+    publications:
+      - authors: Garcés, A.
+        year: "2023"
+        title: Uber, InDrive, and now the ATU? On the limits of State business activities.
+        url: https://bullardfallaezcurra.com/publicaciones/2023/05/29/uber-indriver-y-ahora-la-atu-sobre-los-limites-de-la-actividad-empresarial-del-estado/
+      - authors: Garcés, A.
+        year: "2022"
+        title: Guarding the exit door but not the entrance? The risks of regulatory capture in the appointment of the boards of Peru’s private investment regulatory agencies.
+        url: https://bullardfallaezcurra.com/boletin/2022/02/28/cuidando-la-puerta-de-salida-pero-no-la-de-entrada-los-riesgos-de-captura-regulatoria-en-el-actual-procedimiento-de-designacion-del-consejo-directivo-de-los-organismos-reguladores-de-la-invers/
+      - authors: Garcés, A., Legua, C. & Masnjak, D.
+        year: "2020"
+        title: Incorporating environmental criteria into OSINERGMIN’s Regulatory Impact Assessment process.
+        url: https://conexionambiental.pe/la-incorporacion-de-criterios-ambientales-al-proceso-de-analisis-de-impacto-regulatorio-llevado-a-cabo-por-el-organismo-supervisor-de-la-inversion-en-energia-y-mineria-osinergmin/
+        venue: Conexión Ambiental
+
+  - title: Skills, Languages and Memberships
+    skills:
+      - label: Programming and data analysis software
+        text: Python; R.
+      - label: Languages
+        text: Spanish (native); English (C1, IELTS Academic, October 2025); French (B1, DELF B1, November 2025).
+      - label: Memberships
+        text: Lima Bar Association (since November 2024).

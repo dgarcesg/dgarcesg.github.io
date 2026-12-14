@@ -1,0 +1,86 @@
+@charset "utf-8";
+/* Additions to the academic-homepage template (global.css is left as the template ships it). */
+
+/* Projects page: cards of the same height, cover cropped to the same shape */
+.project-card-img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+    border-top-left-radius: 0.8rem;
+    border-top-right-radius: 0.8rem;
+}
+
+/* Project detail pages */
+.project-content h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.project-content table {
+    margin-bottom: 1rem;
+}
+
+.project-content .featured {
+    border-left: 4px solid #6c757d;
+    padding: 0.5rem 1rem;
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+}
+
+/* Embedded dashboard */
+.embed-dashboard {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    min-height: 520px;
+    max-height: 900px;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.embed-dashboard iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* CV page */
+.cv h2 {
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 0.4rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.cv .cv-entry {
+    margin-bottom: 1.1rem;
+}
+
+.cv .cv-entry-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: 1rem;
+}
+
+.cv .cv-date {
+    color: #6c757d;
+    white-space: nowrap;
+}
+
+.cv .cv-role {
+    font-style: italic;
+}
+
+.cv ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0.3rem;
+}
+
+.cv ul ul {
+    list-style-type: circle;
+}
