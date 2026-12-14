@@ -1,6 +1,7 @@
 ---
 title:    "Guarding the exit door but not the entrance? The risks of regulatory capture in the appointment of the boards of Peru’s private investment regulatory agencies (in Spanish)"
 date:     2022-02-28
+selected: true   # also in the CV: shown in "Selected Publications" on Home
 pub:      "Bullard Falla Ezcurra"
 pub_date: "2022"
 authors:

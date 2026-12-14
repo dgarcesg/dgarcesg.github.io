@@ -1,4 +1,4 @@
-# Adriana Garcés García
+# Diana Adriana Garcés García
 
 My personal website: <https://dgarcesg.github.io>
 
@@ -10,8 +10,8 @@ Built with [Jekyll](https://jekyllrb.com/) and the [academic-homepage](https://g
 | --- | --- |
 | Name, photo, links and "About Me" | `_data/profile.yml`, `assets/img/prof_pic.jpg` |
 | Menu | `_data/navigation.yml` |
-| Publications | `_publications/` |
-| Projects (Projects page and "Selected Repositories" on Home) | `_projects/` |
+| Publications (`selected: true` puts one in "Selected Publications" on Home) | `_publications/` |
+| Repositories (Repositories page and "Selected Repositories" on Home) | `_projects/` |
 | CV page | `_data/cv.yml` |
 | CV in PDF (the "Download PDF" button appears when this file exists) | `assets/pdf/CV_Adriana_Garces_Garcia.pdf` |
 

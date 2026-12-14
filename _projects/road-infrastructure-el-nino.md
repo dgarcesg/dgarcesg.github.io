@@ -10,13 +10,16 @@ img_alt: Map of Peru showing the districts that suffered road destruction in 201
 summary: >-
   An interactive dashboard on how much road infrastructure the 2017 and 2023 Coastal El Niño events
   destroyed in Peru, where the damage was concentrated and which districts lost it in both events.
-# Projects page
+# Repositories page
 question: >-
   How much road infrastructure did the 2017 and 2023 Coastal El Niño events destroy, where was the
   damage concentrated, and which districts lost it in both events?
 result: >-
   294 districts lost road infrastructure in both Niños, and they account for 61% of the bridges
   destroyed in both events (696 of 1,148).
+# Shown on Home and at the top of the detail page
+featured: >-
+  <i class="fas fa-podcast"></i> <em>Featured on the independent journalism podcast <a href="https://www.youtube.com/watch?v=h6RI3uBw9rE&amp;t=1059s" target="_blank">La Contra</a> (November 2026).</em>
 links:
   - name: Dashboard
     url: https://dgarcesg.github.io/infraestructura-vial-fen/
@@ -25,8 +28,6 @@ links:
   - name: La Contra
     url: https://www.youtube.com/watch?v=h6RI3uBw9rE&t=1059s
 ---
-
-<p class="featured"><i class="fas fa-podcast"></i> <em>Featured on the independent journalism podcast <a href="https://www.youtube.com/watch?v=h6RI3uBw9rE&amp;t=1059s" target="_blank">La Contra</a> (November 2026).</em></p>
 
 ## The question
 

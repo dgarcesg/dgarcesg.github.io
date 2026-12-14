@@ -1,6 +1,7 @@
 ---
 title:    "Incorporating environmental criteria into OSINERGMIN’s Regulatory Impact Assessment process (in Spanish)"
 date:     2020-01-01   # only the year is known; the date just keeps the order of the old papers.bib
+selected: true   # also in the CV: shown in "Selected Publications" on Home
 pub:      "Conexión Ambiental"
 pub_date: "2020"
 authors:

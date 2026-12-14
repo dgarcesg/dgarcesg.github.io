@@ -12,7 +12,7 @@ summary: >-
   A tool for public use that lets entrepreneurs know whether what their municipality asks of them
   to obtain an operating licence is allowed by law, and whether INDECOPI has declared it an unlawful
   bureaucratic barrier with general effects.
-# Projects page
+# Repositories page
 question: Can a Lima municipality require this for an operating licence?
 result: >-
   A traffic-light check of each requirement against the law and 530 measures declared bureaucratic

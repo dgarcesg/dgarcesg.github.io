@@ -2,10 +2,10 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # 'bundle exec jekyll serve'. If you change this file, please restart the server process.
 
-title: Adriana Garcés García
+title: Diana Adriana Garcés García
 description: >-
-  Lawyer specialising in competition law, public utility regulation and personal data.
-  Data science projects with Python and AI on Peruvian public data.
+  Peruvian lawyer focused on competition, digital and public utility regulation, using data
+  to diagnose policy problems and turn the analysis into clear, accessible tools.
 lang: en
 url: "https://dgarcesg.github.io"
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -38,7 +38,7 @@ collections:
     output: false
   projects:
     output: true
-    permalink: /projects/:name/
+    permalink: /repositories/:name/
 
 defaults:
   - scope:
@@ -46,4 +46,4 @@ defaults:
       type: projects
     values:
       layout: project
-      navbar_title: Projects
+      navbar_title: Repositories
