@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Template: https://github.com/luost26/academic-homepage -->
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>TUPA bajo la lupa - Diana Adriana Garcés García</title>
+    <meta name="description" content="A tool for public use that lets entrepreneurs know whether what their municipality asks of them to obtain an operating licence is allowed by law, and whether INDECOPI has declared it an unlawful bureaucratic barrier with general effects.">
+    <!-- Same emoji favicon as the previous version of the site -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚖️</text></svg>">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/css/bootstrap.min.css" integrity="sha512-P5MgMn1jBN01asBgU0z60Qk4QxiXo86+wlFahKrsQf37c9cro517WzVSPPV1tDKzhku2iJ2FVgL67wG03SGnNA==" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.1/css/academicons.min.css" integrity="sha512-b1ASx0WHgVFL5ZQhTgiPWX+68KjS38Jk87jg7pe+qC7q9YkEtFq0z7xCglv7qGIs/68d3mAp+StfC8WKC5SSAg==" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/css/global.css">
+    <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100" >
+    <nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
+    <div class="container-lg">
+        <a class="navbar-brand"><strong>Diana Adriana Garcés García</strong></a>
+        <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fas fa-map"></i> Menu
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ml-auto">
+                
+                <li class="nav-item ">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                
+                <li class="nav-item ">
+                    <a class="nav-link" href="/publications">Publications</a>
+                </li>
+                
+                <li class="nav-item active">
+                    <a class="nav-link" href="/repositories/">Repositories</a>
+                </li>
+                
+                <li class="nav-item ">
+                    <a class="nav-link" href="/cv">CV</a>
+                </li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <main class="flex-grow-1 flex-shrink-0 container-lg">
+        
+<div class="row justify-content-center">
+    <div class="col-xl-10">
+        <p class="small mt-3 mb-2">
+            <a href="/repositories/"><i class="fas fa-angle-double-left"></i> All repositories</a>
+        </p>
+        <article class="card border-0 shadow-sm bg-white">
+            <div class="card-body p-4 p-md-5 project-content">
+                <h1 class="h2 mb-3">TUPA bajo la lupa</h1>
+                <p class="abstract-links mb-0">
+                    
+                    <a target="_blank" href="https://github.com/dgarcesg/tupa-bajo-la-lupa">[Code]</a>
+                    
+                    <a target="_blank" href="https://tupa-bajo-la-lupa-tool.streamlit.app/">[App]</a>
+                    
+                </p>
+                <hr>
+                
+                <h2 id="the-problem">The problem</h2>
+
+<p>Entrepreneurs constantly face bureaucratic hurdles when obtaining an operating licence, but few know that an entire legal regime limits what public entities may require: the General Administrative Procedure Law, Legislative Decree 1246 on administrative simplification and the Framework Law on Operating Licences, among others. There is even an adjudicating body that reviews these requirements and orders that they not be applied when it finds them unlawful or unreasonable.</p>
+
+<p>Under Legislative Decree 1256, the Law on the Prevention and Elimination of Bureaucratic Barriers, INDECOPI can declare a requirement unlawful (the entity lacks the authority to impose it, it was not adopted through the proper procedure, or it contravenes a higher-ranking rule) or unreasonable (it is arbitrary or disproportionate). When the declaration has general effects, the requirement can no longer be enforced against anyone from the day after the decision is published in the official gazette, Diario Oficial El Peruano.</p>
+
+<p>The information, however, is scattered across the laws in force and the gazette, where a ruling is easily lost among the regulations published every day. There is no simple way to answer the question “can they ask me for this in my district?”. As a result, many entrepreneurs keep complying with, or paying for, requirements that have already been declared barriers.</p>
+
+<h2 id="the-intervention">The intervention</h2>
+
+<p>“TUPA” stands for <em>Texto Único de Procedimientos Administrativos</em> (Single Text of Administrative Procedures), the document in which every public entity, including municipalities, must list its procedures and their requirements. <em>TUPA bajo la lupa</em> (“TUPA under the magnifying glass”) is a free web application where entrepreneurs describe, in their own words, their district, their business and what the municipality is asking of them. The tool identifies each requirement and checks it against two sources:</p>
+
+<ol>
+  <li>the laws that regulate what may be required; and</li>
+  <li>a database of the measures that INDECOPI declared bureaucratic barriers with general effects, built from the rulings published in the Diario Oficial El Peruano.</li>
+</ol>
+
+<p>The database covers rulings on barriers imposed by municipalities, published between 2017 and 10 November 2026: 530 measures contained in 222 rulings. Each measure was reviewed by hand to determine whether it has general effects, which municipality it applies to and whether it is still in force. 396 measures are linked to the Metropolitan Municipality of Lima and 36 district municipalities; the remaining 134, from outside Metropolitan Lima, are kept only as precedents.</p>
+
+<p>For each query, Claude, Anthropic’s language model, identifies the district, the line of business and each requirement. A search engine retrieves the relevant articles of the applicable laws and the most similar measures in the rulings database. Claude then assesses each requirement and cites the applicable law, and the code checks that the citation appears word for word in the article; if it does not, it is not shown.</p>
+
+<h2 id="the-traffic-light">The traffic light</h2>
+
+<p>The entrepreneur receives a traffic light for each requirement:</p>
+
+<ul>
+  <li>🔴 <strong>Red:</strong> INDECOPI declared that measure a bureaucratic barrier with general effects for their district, and the declaration is already in effect. The app shows INDECOPI’s ruling and article 8 of Legislative Decree 1256.</li>
+  <li>🟡 <strong>Amber:</strong> there are INDECOPI rulings on other districts, or laws that could support its unlawfulness. They are shown with their legal basis.</li>
+  <li>🟢 <strong>Green:</strong> the law allows it to be required.</li>
+</ul>
+
+<p>The red light is not decided by the AI but by a fixed rule: it is assigned only when the requirement matches a measure from the same district that has general effects, is still in force and is already effective.</p>
+
+<figure class="figure my-3">
+  <img src="/assets/img/tupa_semaforo.png" class="figure-img img-fluid rounded border" alt="Screenshot of the app: a red light for a copy of the professional degree requested in Barranco, with the INDECOPI ruling and article 8 of Legislative Decree 1256" />
+  <figcaption class="figure-caption">A red light in the app (the app is in Spanish).</figcaption>
+</figure>
+
+<h2 id="safeguards">Safeguards</h2>
+
+<ul>
+  <li><strong>The legal decision is not made by the AI.</strong> A red light only appears when there is a published ruling with general effects for that district, still in force and already effective.</li>
+  <li><strong>Verifiable citations.</strong> Every citation is checked word for word against the law.</li>
+  <li><strong>Privacy.</strong> ID numbers (DNI), tax IDs (RUC), phone numbers and email addresses are replaced before the text is sent to Claude.</li>
+  <li><strong>Limited use.</strong> Each visitor can make up to 5 queries, there is a cap of 60 per day, and the API account has a spending limit.</li>
+  <li><strong>Guidance, not legal advice.</strong> Complex cases should be reviewed by a lawyer.</li>
+</ul>
+
+<h2 id="limitations">Limitations</h2>
+
+<ul>
+  <li>The data is current as of 10 November 2026.</li>
+  <li>The demo only covers operating licences in Metropolitan Lima; measures from outside Lima serve only as precedents.</li>
+  <li>Amber is not a conclusion: it signals that the case is worth reviewing.</li>
+  <li>There is no real-world usage data or impact evaluation yet.</li>
+  <li>Even with a red light, the municipality may keep requiring the measure, and the person has to enforce the ruling on their own.</li>
+</ul>
+
+<h2 id="policy-implications-and-next-steps">Policy implications and next steps</h2>
+
+<ul>
+  <li><strong>Open data.</strong> A structured, searchable registry of the measures with general effects, by municipality and type of requirement and linked to their publication in the Diario Oficial El Peruano, would solve part of the problem. This project shows that it is feasible.</li>
+  <li><strong>Bringing the information to the moment of the procedure.</strong> INDECOPI or the municipalities themselves could offer the tool at the service counter or in the digital TUPA.</li>
+  <li><strong>Measuring compliance.</strong> Cross-checking current TUPAs against the declared measures would make it possible to detect which municipalities keep requiring them.</li>
+</ul>
+
+<h2 id="use-of-ai">Use of AI</h2>
+
+<p>Claude Code helped build the project, and the app itself calls the Claude API to read each query and assess each requirement. The legal and design decisions were made without AI.</p>
+
+<table class="table table-sm small">
+  <thead>
+    <tr>
+      <th>What Claude Code did</th>
+      <th>What was decided without AI</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Folders, configuration and the README skeleton</td>
+      <td>The problem, the scope (Metropolitan Lima, operating licences) and the privacy rules</td>
+    </tr>
+    <tr>
+      <td>The scraper of the Diario Oficial El Peruano and the loading of INDECOPI’s list</td>
+      <td>The manual review of each measure: general effects, district and which ones the app uses</td>
+    </tr>
+    <tr>
+      <td>Reading the laws article by article; the search index</td>
+      <td>The choice of the 5 laws</td>
+    </tr>
+    <tr>
+      <td>The API call with anonymisation, the prompts and the citation check</td>
+      <td>The criteria for linking a requirement to a published measure</td>
+    </tr>
+    <tr>
+      <td>The red-light rule in code and its tests</td>
+      <td>The colour rules and the fixed texts</td>
+    </tr>
+    <tr>
+      <td>The interface, query limits and error messages</td>
+      <td>How the legal basis is presented</td>
+    </tr>
+    <tr>
+      <td>Publishing on Streamlit and reviewing the history for keys</td>
+      <td>Using the free plan, setting a spending cap and loading the keys manually</td>
+    </tr>
+  </tbody>
+</table>
+
+            </div>
+        </article>
+    </div>
+</div>
+
+    </main>
+    <footer class="footer flex-shrink-0 border-top py-2 mt-5 bg-white small">
+    <div class="container-lg">
+        <div class="row my-3">
+            <div class="col-6">
+                <div class="text-muted">
+                    <i>Last updated: Dec 2026</i>
+                </div>
+            </div>
+            <div class="col-6">
+                <div class="text-right text-muted">
+                    <a href="https://github.com/luost26/academic-homepage" target="_blank"><i class="fas fa-pencil-ruler"></i> academic-homepage</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.0/js/bootstrap.min.js" integrity="sha512-XKa9Hemdy1Ui3KSGgJdgMyYlUg1gM+QhL6cnlyTe2qzMCYm4nAZ1PsVerQzTTXzonUR+dmswHqgJPuwCq1MaAg==" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/github-buttons/2.14.2/buttons.min.js" integrity="sha512-OYwZx04hKFeFNYrWxIyo3atgGpb+cxU0ENWBZs72X7T9U+NoHPM1ftUn/Mfw7dRDXrqWA6M1wBg6z6fGE32aeA==" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+    <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            renderMathInElement(document.body, {
+              delimiters: [
+                  {left: '$$', right: '$$', display: true},
+                  {left: '$', right: '$', display: false}
+              ],
+              throwOnError : false
+            });
+        });
+    </script>
+    <script src="/assets/js/common.js"></script>
+    <script src="/assets/js/bubble_visual_hash.js"></script>
+</body>
+</html>
