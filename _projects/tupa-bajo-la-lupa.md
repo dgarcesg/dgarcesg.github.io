@@ -20,9 +20,8 @@ result: >-
 links:
   - name: Code
     url: https://github.com/dgarcesg/tupa-bajo-la-lupa
-  # The app returned an error on 2026-12-13 ("Error running app"): uncomment these two lines once it is republished.
-  # - name: App
-  #   url: https://tupa-bajo-la-lupa.streamlit.app/
+  - name: App
+    url: https://tupa-bajo-la-lupa-tool.streamlit.app/
 ---
 
 ## The problem
